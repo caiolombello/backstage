@@ -161,7 +161,7 @@
     "lodash": "^4.17.21",
     "logform": "^2.3.2",
     "luxon": "^3.0.0",
-    "minimatch": "^9.0.0",
+    "minimatch": "^11.0.10",
     "minimist": "^1.2.5",
     "morgan": "^1.10.0",
     "mysql2": "^3.0.0",

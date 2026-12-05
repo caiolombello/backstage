@@ -70,7 +70,7 @@
     "is-glob": "^4.0.3",
     "js-yaml": "^4.1.0",
     "lodash": "^4.17.21",
-    "minimatch": "^9.0.0",
+    "minimatch": "^11.0.10",
     "p-limit": "^3.0.2",
     "portfinder": "^1.0.32",
     "ts-morph": "^23.0.0",

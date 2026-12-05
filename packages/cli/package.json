@@ -120,7 +120,7 @@
     "json-schema": "^0.4.0",
     "lodash": "^4.17.21",
     "mini-css-extract-plugin": "^2.4.2",
-    "minimatch": "^9.0.0",
+    "minimatch": "^11.0.10",
     "node-fetch": "^2.7.0",
     "node-libs-browser": "^2.2.1",
     "npm-packlist": "^5.0.0",
@@ -186,13 +186,13 @@
     "del": "^7.0.0",
     "msw": "^1.0.0",
     "nodemon": "^3.0.1",
-    "vite": "^4.4.9",
+    "vite": "^6.4.5",
     "vite-plugin-html": "^3.2.0",
     "vite-plugin-node-polyfills": "^0.22.0"
   },
   "peerDependencies": {
     "@vitejs/plugin-react": "^4.0.4",
-    "vite": "^4.4.9",
+    "vite": "^6.4.5",
     "vite-plugin-html": "^3.2.0",
     "vite-plugin-node-polyfills": "^0.22.0"
   },
